@@ -1,288 +1,288 @@
 [
   {
     "name": "ADRENALINE",
-    "price": 33000,
-    "updated": "08/12/2026 07:27:51"
+    "price": 31000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ALL OUT ATTACK",
-    "price": 1000,
-    "updated": "08/12/2026 07:27:51"
+    "price": 980,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "AMBUSH MASTER",
-    "price": 19888,
-    "updated": "08/12/2026 07:27:51"
+    "price": 19000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "AWAKENING",
-    "price": 14900,
-    "updated": "08/12/2026 07:27:51"
+    "price": 13987,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "BARRICADE",
-    "price": 649,
-    "updated": "08/12/2026 07:27:51"
+    "price": 432,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "BROKEN BONE",
-    "price": 99,
-    "updated": "08/12/2026 07:27:51"
+    "price": 125,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CONTENDER",
-    "price": 399,
-    "updated": "08/12/2026 07:27:51"
+    "price": 280,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRISIS EVASION",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRUSHING FIST",
-    "price": 19,
-    "updated": "08/12/2026 07:27:51"
+    "price": 23,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CURSED DOLL",
-    "price": 7999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 10895,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DISRESPECT",
-    "price": 100,
-    "updated": "08/12/2026 07:27:51"
+    "price": 189,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DIVINE PROTECTION",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DROPS OF ETHER",
-    "price": 200,
-    "updated": "08/12/2026 07:27:51"
+    "price": 222,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EMERGENCY RESCUE",
     "price": 399,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ENHANCED SHIELD",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ETHER PREDATOR",
-    "price": 3,
-    "updated": "08/12/2026 07:27:51"
+    "price": 11,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXPERT",
-    "price": 15400,
-    "updated": "08/12/2026 07:27:51"
+    "price": 11000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXPLOSIVE EXPERT",
-    "price": 33,
-    "updated": "08/12/2026 07:27:51"
+    "price": 19,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FORTITUDE",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GRUDGE",
-    "price": 38999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 43997,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HEAVY ARMOR",
-    "price": 154,
-    "updated": "08/12/2026 07:27:51"
+    "price": 399,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HIT MASTER",
-    "price": 24499,
-    "updated": "08/12/2026 07:27:51"
+    "price": 20000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "KEEN BLUNT WEAPON",
-    "price": 44442,
-    "updated": "08/12/2026 07:27:51"
+    "price": 44996,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "LIGHTNING FURY",
-    "price": 95,
-    "updated": "08/12/2026 07:27:51"
+    "price": 142,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MAGICK STREAM",
-    "price": 55,
-    "updated": "08/12/2026 07:27:51"
+    "price": 499,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASS INCREASE",
-    "price": 39800,
-    "updated": "08/12/2026 07:27:51"
+    "price": 39000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTER BRAWLER",
-    "price": 6218,
-    "updated": "08/12/2026 07:27:51"
+    "price": 4989,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTER OF ESCAPE",
-    "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "price": 9,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTERS TENACITY",
-    "price": 99,
-    "updated": "08/12/2026 07:27:51"
+    "price": 139,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MAX MP INCREASE",
-    "price": 99,
-    "updated": "08/12/2026 07:27:51"
+    "price": 110,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MP EFFICIENCY INCREASE",
-    "price": 111,
-    "updated": "08/12/2026 07:27:51"
+    "price": 159,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "NECROMANCY",
-    "price": 79,
-    "updated": "08/12/2026 07:27:51"
+    "price": 333,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PRECISE DAGGER",
-    "price": 3331,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1200,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PREEMPTIVE STRIKE",
-    "price": 500,
-    "updated": "08/12/2026 07:27:51"
+    "price": 699,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PROPULSION",
-    "price": 222,
-    "updated": "08/12/2026 07:27:51"
+    "price": 442,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "RAID CAPTAIN",
-    "price": 47998,
-    "updated": "08/12/2026 07:27:51"
+    "price": 44498,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SHIELD PIERCING",
-    "price": 19,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SIGHT FOCUS",
-    "price": 427,
-    "updated": "08/12/2026 07:27:51"
+    "price": 457,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPIRIT ABSORPTION",
-    "price": 810,
-    "updated": "08/12/2026 07:27:51"
+    "price": 825,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STABILIZED STATUS",
-    "price": 289,
-    "updated": "08/12/2026 07:27:51"
+    "price": 411,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STRONG WILL",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SUPER CHARGE",
-    "price": 4999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 19998,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "VITAL POINT HIT",
-    "price": 98,
-    "updated": "08/12/2026 07:27:51"
+    "price": 148,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GUARDIAN STONE FRAGMENT",
-    "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "price": 399,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTRUCTION STONE FRAGMENT",
     "price": 499,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTRUCTION STONE",
     "price": 400,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GUARDIAN STONE",
     "price": 350,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRYSTALLIZED GUARDIAN STONE",
-    "price": 29,
-    "updated": "08/12/2026 07:27:51"
+    "price": 20,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRYSTALLIZED DESTRUCTION STONE",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PROTECTION STONE",
     "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "OBLITERATION STONE",
     "price": 12,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "REFINED PROTECTION STONE",
-    "price": 14,
-    "updated": "08/12/2026 07:27:51"
+    "price": 15,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "REFINED OBLITERATION STONE",
-    "price": 40,
-    "updated": "08/12/2026 07:27:51"
+    "price": 42,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY GUARDIAN STONE",
-    "price": 90,
-    "updated": "08/12/2026 07:27:51"
+    "price": 80,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY DESTRUCTION STONE",
-    "price": 304,
-    "updated": "08/12/2026 07:27:51"
+    "price": 300,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY CRYSTALLIZED GUARDIAN STONE",
-    "price": 500,
-    "updated": "08/12/2026 07:27:51"
+    "price": 458,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY CRYSTALLIZED DESTRUCTION STONE",
-    "price": 1499,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1285,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HARMONY SHARD POUCH S",
@@ -301,398 +301,398 @@
   },
   {
     "name": "HONOR SHARD POUCH S",
-    "price": 54,
-    "updated": "08/12/2026 07:27:51"
+    "price": 109,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HONOR SHARD POUCH M",
     "price": 33,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HONOR SHARD POUCH L",
-    "price": 500,
-    "updated": "08/12/2026 07:27:51"
+    "price": 400,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY SHARD POUCH S",
-    "price": 49,
-    "updated": "08/12/2026 07:27:51"
+    "price": 44,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY SHARD POUCH M",
-    "price": 925,
-    "updated": "08/12/2026 07:27:51"
+    "price": 900,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY SHARD POUCH L",
-    "price": 149,
-    "updated": "08/12/2026 07:27:51"
+    "price": 147,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HARMONY LEAPSTONE",
     "price": 10,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "LIFE LEAPSTONE",
     "price": 700,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HONOR LEAPSTONE",
     "price": 30,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GREAT HONOR LEAPSTONE",
-    "price": 7,
-    "updated": "08/12/2026 07:27:51"
+    "price": 6,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MARVELOUS HONOR LEAPSTONE",
-    "price": 44,
-    "updated": "08/12/2026 07:27:51"
+    "price": 40,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "RADIANT HONOR LEAPSTONE",
-    "price": 55,
-    "updated": "08/12/2026 07:27:51"
+    "price": 54,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTINY LEAPSTONE",
-    "price": 12,
-    "updated": "08/12/2026 07:27:51"
+    "price": 10,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GREAT DESTINY LEAPSTONE",
-    "price": 70,
-    "updated": "08/12/2026 07:27:51"
+    "price": 55,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "OREHA FUSION MATERIAL",
     "price": 6,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SUPERIOR OREHA FUSION MATERIAL",
-    "price": 380,
-    "updated": "08/12/2026 07:27:51"
+    "price": 400,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PRIME OREHA FUSION MATERIAL",
-    "price": 29,
-    "updated": "08/12/2026 07:27:51"
+    "price": 28,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS FUSION MATERIAL",
-    "price": 100,
-    "updated": "08/12/2026 07:27:51"
+    "price": 105,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SUPERIOR ABIDOS FUSION MATERIAL",
-    "price": 133,
-    "updated": "08/12/2026 07:27:51"
+    "price": 128,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SOLAR GRACE",
     "price": 9,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SOLAR BLESSING",
-    "price": 94,
-    "updated": "08/12/2026 07:27:51"
+    "price": 93,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SOLAR PROTECTION",
-    "price": 133,
-    "updated": "08/12/2026 07:27:51"
+    "price": 131,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "GLACIERS BREATH",
     "price": 180,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "LAVAS BREATH",
-    "price": 431,
-    "updated": "08/12/2026 07:27:51"
+    "price": 380,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS METALLURGY LEVEL 1",
-    "price": 90,
-    "updated": "08/12/2026 07:27:51"
+    "price": 110,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS TAILORING LEVEL 1",
-    "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "price": 189,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS METALLURGY LEVEL 2",
     "price": 13,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS TAILORING LEVEL 2",
-    "price": 5,
-    "updated": "08/12/2026 07:27:51"
+    "price": 13,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS METALLURGY LEVEL 3",
-    "price": 179,
-    "updated": "08/12/2026 07:27:51"
+    "price": 188,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS TAILORING LEVEL 3",
-    "price": 137,
-    "updated": "08/12/2026 07:27:51"
+    "price": 111,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS METALLURGY LEVEL 4",
-    "price": 39,
-    "updated": "08/12/2026 07:27:51"
+    "price": 45,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS TAILORING LEVEL 4",
-    "price": 85,
-    "updated": "08/12/2026 07:27:51"
+    "price": 77,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY DECAY 16 19",
-    "price": 1,
-    "updated": "08/12/2026 07:27:51"
+    "price": 70,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING DECAY 16 19",
-    "price": 245,
-    "updated": "08/12/2026 07:27:51"
+    "price": 150,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY HELLFIRE 11 14",
-    "price": 665,
-    "updated": "08/12/2026 07:27:51"
+    "price": 664,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING HELLFIRE 11 14",
-    "price": 609,
-    "updated": "08/12/2026 07:27:51"
+    "price": 605,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY HELLFIRE 15 18",
-    "price": 39,
-    "updated": "08/12/2026 07:27:51"
+    "price": 66,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING HELLFIRE 15 18",
-    "price": 5,
-    "updated": "08/12/2026 07:27:51"
+    "price": 8,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY HELLFIRE 19 20",
-    "price": 2012,
-    "updated": "08/12/2026 07:27:51"
+    "price": 2098,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING HELLFIRE 19 20",
-    "price": 515,
-    "updated": "08/12/2026 07:27:51"
+    "price": 850,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ENHANCED METALLURGY HELLFIRE 19 20",
-    "price": 18888,
-    "updated": "08/12/2026 07:27:51"
+    "price": 18887,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ENHANCED TAILORING HELLFIRE 19 20",
-    "price": 11997,
-    "updated": "08/12/2026 07:27:51"
+    "price": 11000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY TREMOR 12 15",
-    "price": 6497,
-    "updated": "08/12/2026 07:27:51"
+    "price": 6239,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING TREMOR 12 15",
-    "price": 2791,
-    "updated": "08/12/2026 07:27:51"
+    "price": 2799,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "METALLURGY TREMOR 16 19",
-    "price": 16980,
-    "updated": "08/12/2026 07:27:51"
+    "price": 18000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TAILORING TREMOR 16 19",
-    "price": 7499,
-    "updated": "08/12/2026 07:27:51"
+    "price": 8499,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SIDEREAL ENERGY",
-    "price": 9999999,
-    "updated": "08/12/2026 06:11:29"
+    "price": 10000000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HP POTION",
-    "price": 11,
-    "updated": "08/12/2026 07:27:51"
+    "price": 500,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MAJOR HP POTION",
-    "price": 110,
-    "updated": "08/12/2026 07:27:51"
+    "price": 99,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ELEMENTAL HP POTION",
-    "price": 197,
-    "updated": "08/12/2026 07:27:51"
+    "price": 189,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID ELEMENTAL HP POTION",
-    "price": 429,
-    "updated": "08/12/2026 07:27:51"
+    "price": 428,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CORROSIVE BOMB",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID CORROSIVE BOMB",
-    "price": 300,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DARK GRENADE",
-    "price": 125,
-    "updated": "08/12/2026 07:27:51"
+    "price": 118,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID DARK GRENADE",
-    "price": 307,
-    "updated": "08/12/2026 07:27:51"
+    "price": 305,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "DESTRUCTION BOMB",
     "price": 70,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID DESTRUCTION BOMB",
     "price": 300,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ELECTRIC GRENADE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID ELECTRIC GRENADE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FLAME GRENADE",
-    "price": 99,
-    "updated": "08/12/2026 07:27:51"
+    "price": 98,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID FLAME GRENADE",
     "price": 650,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FLASH GRENADE",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID FLASH GRENADE",
     "price": 990,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FROST GRENADE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID FROST GRENADE",
     "price": 990,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SACRED BOMB",
-    "price": 399,
-    "updated": "08/12/2026 07:27:51"
+    "price": 299,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID SACRED BOMB",
-    "price": 375,
-    "updated": "08/12/2026 07:27:51"
+    "price": 372,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SLEEP BOMB",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID SLEEP BOMB",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CLAY GRENADE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID CLAY GRENADE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "THUNDER POTION",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID THUNDER POTION",
     "price": 150,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "WHIRLWIND GRENADE",
-    "price": 129,
-    "updated": "08/12/2026 07:27:51"
+    "price": 124,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID WHIRLWIND GRENADE",
     "price": 355,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CAMOUFLAGE ROBE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID CAMOUFLAGE ROBE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CAMPFIRE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID CAMPFIRE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FLARE",
@@ -707,37 +707,37 @@
   {
     "name": "PANACEA",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID PANACEA",
     "price": 310,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SACRED CHARM",
-    "price": 99,
-    "updated": "08/12/2026 07:27:51"
+    "price": 188,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID SACRED CHARM",
-    "price": 276,
-    "updated": "08/12/2026 07:27:51"
+    "price": 275,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STEALTH ROBE",
-    "price": 400,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID STEALTH ROBE",
     "price": 999,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "LUTERAS HORN",
     "price": 150,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "REPAIR SHOP PORTAL SCROLL",
@@ -747,57 +747,57 @@
   {
     "name": "TAUNTING SCARECROW",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID TAUNTING SCARECROW",
-    "price": 990,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TIME STOP POTION",
     "price": 30,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MARCHING FLAG",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID MARCHING FLAG",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "PROTECTIVE POTION",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID PROTECTIVE POTION",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPRINTERS ROBE",
     "price": 50,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPLENDID SPRINTERS ROBE",
     "price": 1000,
-    "updated": "08/12/2026 03:05:07"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STIMULANT",
-    "price": 140,
-    "updated": "08/12/2026 07:27:51"
+    "price": 139,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ATROPINE POTION",
-    "price": 247,
-    "updated": "08/12/2026 07:27:51"
+    "price": 246,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS GARLIC STEAK",
@@ -817,32 +817,32 @@
   {
     "name": "ARTISANS STEAK",
     "price": 3000,
-    "updated": "07/12/2026 21:46:37"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ARTISANS STEW",
-    "price": 3000,
-    "updated": "07/12/2026 21:46:37"
+    "price": 2000,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXPERT BUTTER STEAK",
     "price": 2999,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTERS CHEWY GRILLED",
     "price": 928,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTERS HERB STEAK",
-    "price": 1617,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1616,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTERS MOIST OMELET",
-    "price": 1300,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1399,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SPECIALIST BEEF",
@@ -861,133 +861,133 @@
   },
   {
     "name": "VIRTUOSO STRIPLOIN",
-    "price": 3318,
-    "updated": "08/12/2026 07:27:51"
+    "price": 3307,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "WILD FLOWER",
-    "price": 278,
-    "updated": "08/12/2026 07:27:51"
+    "price": 277,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "SHY WILD FLOWER",
     "price": 798,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "BRIGHT WILD FLOWER",
-    "price": 1576,
-    "updated": "08/12/2026 07:27:51"
+    "price": 2552,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS WILD FLOWER",
-    "price": 2299,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1498,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TIMBER",
-    "price": 86,
-    "updated": "08/12/2026 07:27:51"
+    "price": 88,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TENDER TIMBER",
-    "price": 170,
-    "updated": "08/12/2026 07:27:51"
+    "price": 171,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STURDY TIMBER",
-    "price": 731,
-    "updated": "08/12/2026 07:27:51"
+    "price": 732,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS TIMBER",
-    "price": 748,
-    "updated": "08/12/2026 07:27:51"
+    "price": 888,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "IRON ORE",
-    "price": 119,
-    "updated": "08/12/2026 07:27:51"
+    "price": 114,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "HEAVY IRON ORE",
     "price": 153,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "STRONG IRON ORE",
-    "price": 695,
-    "updated": "08/12/2026 07:27:51"
+    "price": 690,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS IRON ORE",
-    "price": 2500,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1047,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TREATED MEAT",
-    "price": 194,
-    "updated": "08/12/2026 07:27:51"
+    "price": 200,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "THICK RAW MEAT",
-    "price": 154,
-    "updated": "08/12/2026 07:27:51"
+    "price": 150,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "OREHA THICK MEAT",
-    "price": 4490,
-    "updated": "08/12/2026 07:27:51"
+    "price": 4496,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS THICK RAW MEAT",
-    "price": 999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 998,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXOTIC LEATHER",
     "price": 15,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRYSTALLIZED HUNTING BAUBLE",
     "price": 4437,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "FISH",
-    "price": 122,
-    "updated": "08/12/2026 07:27:51"
+    "price": 89,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "REDFLESH FISH",
-    "price": 143,
-    "updated": "08/12/2026 07:27:51"
+    "price": 139,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "OREHA SOLAR CARP",
     "price": 88,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ABIDOS SOLAR CARP",
-    "price": 1869,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1389,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRYSTALLIZED FISHING BAUBLE",
     "price": 2700,
-    "updated": "08/12/2026 07:27:51"
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ANCIENT RELIC",
-    "price": 318,
-    "updated": "08/12/2026 07:27:51"
+    "price": 310,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "RARE RELIC",
-    "price": 285,
-    "updated": "08/12/2026 07:27:51"
+    "price": 263,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "OREHA RELIC",
@@ -996,42 +996,42 @@
   },
   {
     "name": "ABIDOS RELIC",
-    "price": 1395,
-    "updated": "08/12/2026 07:27:51"
+    "price": 1226,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "CRYSTALLIZED EXCAVATING BAUBLE",
-    "price": 1999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 4444,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXOTIC RELIC",
-    "price": 22,
-    "updated": "08/12/2026 07:27:51"
+    "price": 20,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "APPRENTICE CRAFT KIT",
-    "price": 999,
-    "updated": "08/12/2026 07:27:51"
+    "price": 998,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "ADEPT CRAFT KIT",
-    "price": 94,
-    "updated": "08/12/2026 07:27:51"
+    "price": 17,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "EXPERT CRAFT KIT",
-    "price": 395,
-    "updated": "08/12/2026 07:27:51"
+    "price": 400,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "MASTER CRAFT KIT",
-    "price": 14990,
-    "updated": "08/12/2026 07:27:51"
+    "price": 14950,
+    "updated": "08/12/2026 20:30:10"
   },
   {
     "name": "TOOL CRAFTING PART",
-    "price": 46,
-    "updated": "08/12/2026 07:27:51"
+    "price": 45,
+    "updated": "08/12/2026 20:30:10"
   }
 ]
